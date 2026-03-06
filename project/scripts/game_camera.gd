@@ -1,8 +1,8 @@
 extends Camera2D
-class_name GameCameraEnhanced
+class_name GameCamera
 
 ## ═══════════════════════════════════════════════════════════════════════════════
-## GameCameraEnhanced — Full-featured game camera with cinematic capabilities
+## GameCamera — Full-featured game camera with cinematic capabilities
 ## ═══════════════════════════════════════════════════════════════════════════════
 ##
 ## Extends standard camera with: target following, look-ahead, world bounds
