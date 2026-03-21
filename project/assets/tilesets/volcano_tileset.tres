@@ -1,9 +1,6 @@
 [gd_resource type="TileSet" format=3 uid="uid://c3mhdtud72g10"]
 
-[ext_resource type="Texture2D" uid="uid://chtfq030scmvw" path="res://assets/volcano_assets/tileset.png" id="1_auls4"]
-
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_d2r11"]
-texture = ExtResource("1_auls4")
 margins = Vector2i(4, 0)
 texture_region_size = Vector2i(32, 32)
 0:0/0 = 0
